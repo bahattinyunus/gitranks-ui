@@ -160,3 +160,18 @@ The code in this repository is released under the [MIT License](LICENSE). The Gi
 If GitRanks is useful to you, star the repository, put a badge in your README, or share your rank with a friend.
 
 <sub>Built by [@maslianok](https://github.com/maslianok). Yes, I've checked my own rank.</sub>
+
+---
+
+<!-- ARAT-DYNAMICS-BRAND -->
+<p align="center">
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>BUILDING WHAT COMES NEXT</strong><br/>
+  <sub>Designed &amp; engineered by <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
